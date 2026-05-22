@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Etapa 1 del workshop: trabajar con agentes de IA sin memoria explícita."
+    />
+    <title>Etapa 1: sin memoria explícita</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">Workshop IA + Memoria</div>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="index.html">Resumen</a>
+          <a aria-current="page" href="etapa-1.html">Etapa 1</a>
+          <a href="etapa-2.html">Etapa 2</a>
+          <a href="etapa-3.html">Etapa 3</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Etapa 1</p>
+          <h1>Sin memoria explícita: el agente improvisa con lo que ve</h1>
+          <p class="lead">
+            No hay instrucciones persistentes ni memoria del proyecto. El agente
+            depende del prompt, del historial visible y de explorar el
+            repositorio cada vez que necesita contexto.
+          </p>
+        </div>
+        <aside class="hero-visual">
+          <strong>0</strong>
+          <span>estructura de memoria mantenida por el equipo.</span>
+        </aside>
+      </section>
+
+      <section class="grid-3" aria-label="Pros, contras y encaje">
+        <article class="card green">
+          <h3>Pros</h3>
+          <ul>
+            <li>No requiere setup ni disciplina previa.</li>
+            <li>Funciona para tareas pequeñas o exploratorias.</li>
+            <li>No añade documentación que mantener.</li>
+          </ul>
+        </article>
+        <article class="card red">
+          <h3>Contras</h3>
+          <ul>
+            <li>El agente redescubre decisiones en cada sesión.</li>
+            <li>Puede ignorar reglas tácitas del equipo.</li>
+            <li>La calidad depende demasiado de cada prompt.</li>
+          </ul>
+        </article>
+        <article class="card amber">
+          <h3>Cuándo encaja</h3>
+          <ul>
+            <li>Repositorios pequeños.</li>
+            <li>Prototipos desechables.</li>
+            <li>Consultas puntuales sin continuidad.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Impacto en el trabajo</h2>
+          <p class="muted">
+            Esta etapa parece barata porque no carga memoria, pero traslada el
+            coste a exploración, preguntas repetidas y decisiones inconsistentes.
+          </p>
+        </div>
+        <div class="matrix-wrap">
+          <table class="matrix">
+            <tbody>
+              <tr>
+                <th>Calidad de respuestas</th>
+                <td>
+                  Variable. El agente puede acertar, pero no tiene una fuente
+                  estable de decisiones, acuerdos o restricciones del proyecto.
+                </td>
+              </tr>
+              <tr>
+                <th>Velocidad</th>
+                <td>
+                  Rápida en preguntas simples; lenta cuando necesita reconstruir
+                  arquitectura, flujos, comandos o criterios de revisión.
+                </td>
+              </tr>
+              <tr>
+                <th>Continuidad</th>
+                <td>
+                  Baja. Al cambiar de sesión, agente o ventana de contexto, gran
+                  parte del conocimiento práctico se pierde.
+                </td>
+              </tr>
+              <tr>
+                <th>Equipos</th>
+                <td>
+                  Cada persona termina enseñando al agente a su manera. Eso
+                  dificulta estandarizar patrones y compartir aprendizajes.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="callout">
+        Frase para explicar al equipo: sin memoria explícita, cada conversación
+        empieza con una pequeña investigación forense.
+      </section>
+    </main>
+  </body>
+</html>

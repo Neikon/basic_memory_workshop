@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Etapa 2 del workshop: usar archivos AGENTS.md o MEMORY.md como memoria de proyecto."
+    />
+    <title>Etapa 2: archivos de memoria</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">Workshop IA + Memoria</div>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="index.html">Resumen</a>
+          <a href="etapa-1.html">Etapa 1</a>
+          <a aria-current="page" href="etapa-2.html">Etapa 2</a>
+          <a href="etapa-3.html">Etapa 3</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Etapa 2</p>
+          <h1>Archivos de memoria: el agente ya tiene una libreta</h1>
+          <p class="lead">
+            El equipo mantiene uno o varios archivos como <code>AGENTS.md</code>
+            o <code>MEMORY.md</code>. Ahí viven reglas, comandos, decisiones,
+            riesgos y contexto persistente del proyecto.
+          </p>
+        </div>
+        <aside class="hero-visual">
+          <strong>2.523</strong>
+          <span>tokens estimados cargados en el caso monolítico del ejemplo.</span>
+        </aside>
+      </section>
+
+      <section class="grid-3" aria-label="Pros, contras y encaje">
+        <article class="card green">
+          <h3>Pros</h3>
+          <ul>
+            <li>Muy fácil de adoptar.</li>
+            <li>Versionable y revisable con Git.</li>
+            <li>Reduce preguntas repetidas y mejora continuidad.</li>
+          </ul>
+        </article>
+        <article class="card red">
+          <h3>Contras</h3>
+          <ul>
+            <li>Tiende a crecer como archivo monolítico.</li>
+            <li>Carga contexto aunque no se necesite para la tarea.</li>
+            <li>Es difícil navegar relaciones entre decisiones.</li>
+          </ul>
+        </article>
+        <article class="card amber">
+          <h3>Cuándo encaja</h3>
+          <ul>
+            <li>Equipos que empiezan a sistematizar IA.</li>
+            <li>Repositorios con pocas áreas de conocimiento.</li>
+            <li>Proyectos donde basta una guía compacta.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section grid-2">
+        <article class="card amber">
+          <h3>Al principio</h3>
+          <p class="muted">
+            El archivo es pequeño, claro y muy útil. El agente arranca mejor,
+            respeta comandos del repo y pregunta menos por convenciones básicas.
+          </p>
+        </article>
+        <article class="card red">
+          <h3>Después</h3>
+          <p class="muted">
+            El archivo acumula arquitectura, bugs, workflows, riesgos y
+            decisiones históricas. Cargarlo entero empieza a competir con el
+            contexto útil de la tarea.
+          </p>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Datos del ejemplo real</h2>
+          <p class="muted">
+            El patrón monolítico es valioso, pero convierte la memoria en un
+            bloque que viaja completo al reconstruir contexto inicial.
+          </p>
+        </div>
+        <div class="bars">
+          <div class="bar-row">
+            <div class="bar-label">AGENTS.md antiguo</div>
+            <div class="bar-track"><div class="bar-fill w12"></div></div>
+            <div class="bar-value">313 tokens</div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">MEMORY.md</div>
+            <div class="bar-track"><div class="bar-fill w88"></div></div>
+            <div class="bar-value">2.210 tokens</div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">Total inicial</div>
+            <div class="bar-track"><div class="bar-fill w100"></div></div>
+            <div class="bar-value">2.523 tokens</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="matrix-wrap">
+          <table class="matrix">
+            <tbody>
+              <tr>
+                <th>Calidad</th>
+                <td>
+                  Mejora porque el agente tiene una fuente explícita para reglas,
+                  comandos, decisiones y límites del proyecto.
+                </td>
+              </tr>
+              <tr>
+                <th>Velocidad</th>
+                <td>
+                  Sube al arrancar, pero baja cuando el archivo crece y obliga a
+                  leer contexto irrelevante para tareas pequeñas.
+                </td>
+              </tr>
+              <tr>
+                <th>Equipos</th>
+                <td>
+                  Es el primer paso serio: la memoria deja de estar en la cabeza
+                  de una persona y pasa a ser un artefacto compartido.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="callout">
+        Frase para explicar al equipo: los archivos de memoria son un gran paso,
+        pero convierten la memoria en una mochila que el agente carga siempre.
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Etapa 3 del workshop: usar Basic Memory MCP con notas atómicas, observaciones y relaciones."
+    />
+    <title>Etapa 3: Basic Memory MCP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">Workshop IA + Memoria</div>
+        <nav class="nav" aria-label="Navegación principal">
+          <a href="index.html">Resumen</a>
+          <a href="etapa-1.html">Etapa 1</a>
+          <a href="etapa-2.html">Etapa 2</a>
+          <a aria-current="page" href="etapa-3.html">Etapa 3</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Etapa 3</p>
+          <h1>Basic Memory MCP: memoria como grafo consultable</h1>
+          <p class="lead">
+            La memoria deja de ser un archivo gigante. Pasa a ser un conjunto de
+            notas atómicas con observaciones y relaciones, y el agente recupera
+            contexto bajo demanda.
+          </p>
+        </div>
+        <aside class="hero-visual">
+          <strong>399</strong>
+          <span>tokens estimados para arrancar con la guía mínima.</span>
+        </aside>
+      </section>
+
+      <section class="grid-3" aria-label="Pros, contras y encaje">
+        <article class="card green">
+          <h3>Pros</h3>
+          <ul>
+            <li>Memoria granular, enlazada y reutilizable.</li>
+            <li>Menos contexto cargado por defecto.</li>
+            <li>Mejor recuperación por tema, decisión o riesgo.</li>
+          </ul>
+        </article>
+        <article class="card red">
+          <h3>Contras</h3>
+          <ul>
+            <li>Necesita disciplina de escritura.</li>
+            <li>Requiere setup de MCP y proyecto por repo.</li>
+            <li>Hay que evitar duplicados y notas demasiado vagas.</li>
+          </ul>
+        </article>
+        <article class="card blue">
+          <h3>Cuándo encaja</h3>
+          <ul>
+            <li>Equipos con varios agentes o sesiones frecuentes.</li>
+            <li>Repositorios con muchas decisiones persistentes.</li>
+            <li>Proyectos donde la continuidad importa.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section metrics">
+        <article class="metric teal">
+          <strong>913</strong>
+          <p class="muted">
+            tokens estimados si se arranca con overview además de la guía mínima.
+          </p>
+        </article>
+        <article class="metric green">
+          <strong>1.610</strong>
+          <p class="muted">
+            tokens evitados por intercambio frente al monolito cuando se usa
+            Basic Memory con overview.
+          </p>
+        </article>
+        <article class="metric violet">
+          <strong>9.985</strong>
+          <p class="muted">
+            tokens de memoria disponible en el ejemplo, consultables sin viajar
+            siempre en el prompt.
+          </p>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Cómo mejora el día a día</h2>
+        </div>
+        <div class="matrix-wrap">
+          <table class="matrix">
+            <tbody>
+              <tr>
+                <th>Mejor respuesta</th>
+                <td>
+                  El agente puede recuperar notas relacionadas: arquitectura,
+                  riesgos, workflows, decisiones y convenciones.
+                </td>
+              </tr>
+              <tr>
+                <th>Más velocidad</th>
+                <td>
+                  Hay menos exploración repetida. La IA pregunta menos y ejecuta
+                  antes porque tiene contexto durable.
+                </td>
+              </tr>
+              <tr>
+                <th>Menos tokens por turno</th>
+                <td>
+                  Si el historial completo se reenvía, el archivo monolítico ya
+                  no viaja en cada intercambio. En el escenario mínimo se evitan
+                  unos 2.124 tokens por turno.
+                </td>
+              </tr>
+              <tr>
+                <th>Más memoria total</th>
+                <td>
+                  El equipo puede tener más conocimiento documentado sin pagar el
+                  coste de cargarlo todo al inicio de cada sesión.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Reglas prácticas para equipos</h2>
+          <p class="muted">
+            Basic Memory funciona mejor cuando se trata como infraestructura de
+            proyecto, no como un cajón de notas sueltas.
+          </p>
+        </div>
+        <div class="grid-2">
+          <article class="card teal">
+            <h3>Diseño de memoria</h3>
+            <ol>
+              <li>Crear un proyecto Basic Memory por repositorio.</li>
+              <li>Empezar por una nota overview enlazada.</li>
+              <li>Separar arquitectura, workflows, riesgos y decisiones.</li>
+            </ol>
+          </article>
+          <article class="card green">
+            <h3>Disciplina de mantenimiento</h3>
+            <ol>
+              <li>Escribir observaciones atómicas.</li>
+              <li>Relacionar notas en vez de duplicar contexto.</li>
+              <li>Actualizar memoria en cambios relevantes.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="callout">
+        Frase para explicar al equipo: Basic Memory convierte la memoria del
+        agente en infraestructura del proyecto, no en texto pegado al prompt.
+      </section>
+    </main>
+  </body>
+</html>

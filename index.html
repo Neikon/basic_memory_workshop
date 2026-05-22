@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Mini-workshop visual sobre madurez de memoria para agentes de IA en desarrollo de software."
+    />
+    <title>Workshop: memoria para agentes de IA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">Workshop IA + Memoria</div>
+        <nav class="nav" aria-label="Navegación principal">
+          <a aria-current="page" href="index.html">Resumen</a>
+          <a href="etapa-1.html">Etapa 1</a>
+          <a href="etapa-2.html">Etapa 2</a>
+          <a href="etapa-3.html">Etapa 3</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">De improvisar a operar con memoria</p>
+          <h1>Tres formas de trabajar con agentes de IA en software</h1>
+          <p class="lead">
+            Una progresión práctica para equipos técnicos: primero sin memoria,
+            después con archivos versionados y finalmente con Basic Memory MCP
+            como memoria granular, enlazada y consultable bajo demanda.
+          </p>
+        </div>
+        <aside class="hero-visual">
+          <strong>84%</strong>
+          <span>
+            menos contexto inicial al pasar de un archivo monolítico a una guía
+            mínima con Basic Memory.
+          </span>
+        </aside>
+      </section>
+
+      <section class="timeline" aria-label="Etapas del workshop">
+        <article class="stage" data-step="1">
+          <h3>Sin memoria explícita</h3>
+          <p class="muted">
+            El agente trabaja con el prompt, el historial visible y lo que logra
+            descubrir en el repositorio durante esa conversación.
+          </p>
+          <a href="etapa-1.html">Ver etapa 1</a>
+        </article>
+        <article class="stage" data-step="2">
+          <h3>Archivos AGENTS.md / MEMORY.md</h3>
+          <p class="muted">
+            El equipo concentra reglas, comandos, decisiones y contexto
+            persistente en uno o varios archivos versionados.
+          </p>
+          <a href="etapa-2.html">Ver etapa 2</a>
+        </article>
+        <article class="stage" data-step="3">
+          <h3>Basic Memory MCP</h3>
+          <p class="muted">
+            La memoria se divide en notas atómicas con observaciones y
+            relaciones. El agente recupera solo lo relevante.
+          </p>
+          <a href="etapa-3.html">Ver etapa 3</a>
+        </article>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Qué cambia en cada salto</h2>
+          <p class="muted">
+            La madurez no consiste en recordar más texto, sino en reducir
+            redescubrimiento y entregar al agente el contexto justo para decidir
+            mejor.
+          </p>
+        </div>
+        <div class="matrix-wrap">
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th>Dimensión</th>
+                <th>Etapa 1</th>
+                <th>Etapa 2</th>
+                <th>Etapa 3</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Continuidad</th>
+                <td><span class="tag red">Baja</span>Depende del historial.</td>
+                <td>
+                  <span class="tag amber">Media</span>Hay memoria, pero suele
+                  crecer en bloque.
+                </td>
+                <td>
+                  <span class="tag green">Alta</span>Conocimiento persistente y
+                  navegable.
+                </td>
+              </tr>
+              <tr>
+                <th>Calidad</th>
+                <td>Variable: más inferencia y más preguntas repetidas.</td>
+                <td>Mejor: el agente conoce reglas y decisiones básicas.</td>
+                <td>Más precisa: recupera contexto por tema y relaciones.</td>
+              </tr>
+              <tr>
+                <th>Velocidad</th>
+                <td>Lenta cuando hay que reconstruir arquitectura o criterios.</td>
+                <td>Más rápida al arrancar, con carga fija de contexto.</td>
+                <td>Rápida y selectiva: busca la pieza necesaria.</td>
+              </tr>
+              <tr>
+                <th>Coste de contexto</th>
+                <td>Invisible, pero alto por exploración repetida.</td>
+                <td>Predecible, aunque acumulativo en conversaciones largas.</td>
+                <td>Controlado: memoria disponible sin cargarla toda.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>Datos reales usados en el ejemplo</h2>
+          <p class="muted">
+            Estimación simple: 4 caracteres por token. Las cifras sirven para
+            comparar órdenes de magnitud, no para modelar facturación exacta.
+          </p>
+        </div>
+        <div class="bars">
+          <div class="bar-row">
+            <div class="bar-label">Archivo monolítico</div>
+            <div class="bar-track"><div class="bar-fill w100"></div></div>
+            <div class="bar-value">2.523 tokens</div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">Basic Memory mínimo</div>
+            <div class="bar-track"><div class="bar-fill w16"></div></div>
+            <div class="bar-value">399 tokens</div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label">Con overview</div>
+            <div class="bar-track"><div class="bar-fill w36"></div></div>
+            <div class="bar-value">913 tokens</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section metrics">
+        <article class="metric teal">
+          <strong>9.985</strong>
+          <p class="muted">
+            tokens estimados de memoria disponible en Basic Memory sin cargarlos
+            todos al iniciar.
+          </p>
+        </article>
+        <article class="metric green">
+          <strong>2.124</strong>
+          <p class="muted">
+            tokens evitados por intercambio si solo se necesita el contexto
+            mínimo frente al archivo monolítico.
+          </p>
+        </article>
+        <article class="metric blue">
+          <strong>21.240</strong>
+          <p class="muted">
+            tokens evitados en 10 intercambios en el escenario mínimo de una
+            conversación larga.
+          </p>
+        </article>
+      </section>
+
+      <section class="callout note">
+        Matiz importante: "menos tokens al empezar" significa al abrir una nueva
+        sesión de trabajo o reconstruir contexto inicial. Dentro de una misma
+        conversación, el ahorro se mantiene por turno si el historial completo se
+        reenvía, porque la memoria monolítica ya no viaja en cada intercambio.
+        El coste económico puede variar con prompt caching, pero la ventaja de
+        contexto sigue siendo real.
+      </section>
+
+      <p class="footer">
+        Material estático para workshop técnico. Rutas relativas compatibles con
+        GitHub Pages.
+      </p>
+    </main>
+  </body>
+</html>
