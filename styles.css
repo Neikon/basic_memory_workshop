@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: light dark;
   --ink: #17202a;
   --muted: #5b6675;
   --paper: #f5f7fb;
@@ -13,6 +13,42 @@
   --violet: #7057d9;
   --slate: #334155;
   --shadow: 0 16px 36px rgba(23, 32, 42, 0.08);
+  --matrix-head: #eef3fa;
+  --bar-track: #e7edf4;
+  --callout-bg: #ffffff;
+  --callout-ink: #14532d;
+  --note-bg: #fff8eb;
+  --note-line: #f1d39d;
+  --note-ink: #68410d;
+  --code-bg: #edf2f7;
+  --step-mark: rgba(36, 87, 214, 0.1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #edf3fb;
+    --muted: #aab6c5;
+    --paper: #10151d;
+    --panel: #18212c;
+    --line: #314052;
+    --blue: #7ba7ff;
+    --teal: #42d3c4;
+    --green: #53c878;
+    --amber: #f1aa4b;
+    --red: #f06f7b;
+    --violet: #a896ff;
+    --slate: #d8e2ef;
+    --shadow: 0 16px 36px rgba(0, 0, 0, 0.3);
+    --matrix-head: #202b38;
+    --bar-track: #263343;
+    --callout-bg: #13251c;
+    --callout-ink: #b9f5c9;
+    --note-bg: #2a2111;
+    --note-line: #78531d;
+    --note-ink: #f8d895;
+    --code-bg: #111923;
+    --step-mark: rgba(123, 167, 255, 0.12);
+  }
 }
 
 * {
@@ -266,7 +302,7 @@ li {
 }
 
 .stage::before {
-  color: rgba(36, 87, 214, 0.1);
+  color: var(--step-mark);
   content: attr(data-step);
   font-size: 6rem;
   font-weight: 950;
@@ -320,7 +356,7 @@ li {
 }
 
 .matrix th {
-  background: #eef3fa;
+  background: var(--matrix-head);
   color: var(--slate);
 }
 
@@ -375,7 +411,7 @@ li {
 }
 
 .bar-track {
-  background: #e7edf4;
+  background: var(--bar-track);
   border-radius: 7px;
   height: 24px;
   overflow: hidden;
@@ -422,17 +458,18 @@ li {
 }
 
 .callout {
+  background: var(--callout-bg);
   border-left: 6px solid var(--green);
-  color: #14532d;
+  color: var(--callout-ink);
   font-weight: 850;
   margin-top: 28px;
   padding: 22px;
 }
 
 .note {
-  background: #fff8eb;
-  border-color: #f1d39d;
-  color: #68410d;
+  background: var(--note-bg);
+  border-color: var(--note-line);
+  color: var(--note-ink);
 }
 
 .footer {
@@ -442,7 +479,7 @@ li {
 }
 
 code {
-  background: #edf2f7;
+  background: var(--code-bg);
   border: 1px solid var(--line);
   border-radius: 6px;
   color: var(--slate);
